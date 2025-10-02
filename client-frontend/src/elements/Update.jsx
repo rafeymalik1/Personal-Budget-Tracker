@@ -9,20 +9,6 @@ function Update() {
 
   const id = location.pathname.split("/")[2]
 
-  // const [values, setValues] = useState({})
-  // useEffect(()=>{
-  //   const fetchTransaction = async ()=>{
-  //     try{
-  //       const res = await axios.put("http://localhost:5000/transaction/:"+ id)
-  //       setValues(res.data);
-  //       // console.log(res.data[0].amount)
-  //     }catch(err){
-  //       console.log(err)
-  //     }
-  //   }
-  //   fetchTransaction()
-  // }, [])
-
   const [values, setValues] = useState({
       amount: '',
       type: '',
